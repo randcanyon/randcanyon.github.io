@@ -1,0 +1,9 @@
+{
+  "name": "BC Image Filler",
+  "id": "bc-image-filler-01",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ]
+}

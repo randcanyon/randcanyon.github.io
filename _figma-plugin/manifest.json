@@ -1,0 +1,9 @@
+{
+  "name": "BB Image Filler",
+  "id": "bb-image-filler-01",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ]
+}
